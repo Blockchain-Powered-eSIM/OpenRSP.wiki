@@ -34,5 +34,3 @@
 - The Root CA issues and signs certificates for Intermediate Certificate Authorities (Intermediate CAs), which in turn issue certificates to End-Entities (Leaf Certificates), such as websites or users.  
 - To establish trust, each certificate in the chain must be verified by the certificate above it, with the process starting from the end-entity’s certificate and moving up to the intermediate and root certificates.
 - If any part of this chain is invalid, revoked, or tampered with, the entire chain is considered untrusted, which compromises the security of the system.
-
-> :newspaper: The GSMA is the root CA in the chain of trust based on x.509 certs and the shift of trust is moving from GSMA to EU Union and Root CA.
